@@ -1,4 +1,4 @@
-# Admin Flow: 
+# Employee Flow: 
 
 ### 1. Introduction Page: The Employee comes to this page when he opens the Mobile application.
 ![LandingPage](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-08-30%2010-55-09.png)
