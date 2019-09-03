@@ -22,7 +22,7 @@
 ### 7. Employee Profile Page: The Employee can see his profile details in this page by clicking it on the side bar.
 ![Profile Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-08-30%2010-55-47.png)
 
-### 8. Employee New ticket Page: The Employee can go to this page when he wants to raise a ticket based on his problem which is located in the side bar.
+### 8. Employee New ticket Page: The Employee can go to this page when he wants to raise a ticket based on his problem.
 ![New Ticket Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-08-30%2010-55-51.png)
 
 ### 9. Employee Ticket Status Page: The Employee can go to this page when he wants to check the status of his ticket which is located in the side bar.
