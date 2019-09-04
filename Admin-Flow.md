@@ -12,8 +12,7 @@
 ### 4. Add Support staff Page: Through this page an admin can add a support staff member .
 ![add support staff Page](https://github.com/Akshayvellanki/abc/blob/team3/admin4.png)
 
-### 5.Ticket status Page: Through this page an admin can check the status of the ticket.
+### 5.Ticket status Page: Through this page an admin can check the status of the ticket and also the tickets which are raised.
 ![Ticket status Page](https://github.com/Akshayvellanki/abc/blob/team3/admin5.png)
 
-### 6.Ticket Page: Through this page an admin can check the status of the ticket.
-![Ticket Page](https://github.com/Akshayvellanki/abc/blob/team3/admin5.png)
+
