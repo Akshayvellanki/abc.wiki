@@ -1,7 +1,7 @@
 # Super Admin's Flow: 
 
 ### 1. Super Admin Landing Page: The Super Admin comes to this page after he gets into the application.
-![LandingPage](https://github.com/Akshayvellanki/abc/blob/team3/admin%201.png)
+![LandingPage](https://github.com/Akshayvellanki/abc/blob/team3/super%20home.png)
 
 ### 2. Super Admin Side Drawer: This is the View of Super admin's side drawer .
 ![ Side Drawer](https://github.com/Akshayvellanki/abc/blob/team3/super%20side.png)
