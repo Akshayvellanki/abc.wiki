@@ -1,7 +1,7 @@
 # Admin Flow: 
 
 ### 1. Admin Landing Page: The Admin comes to this page after he does login.
-![LandingPage](https://github.com/Akshayvellanki/abc/blob/team3/super%20home.png)
+![LandingPage](https://github.com/Akshayvellanki/abc/blob/team3/admin%201.png)
 
 ### 2. Admin Side Drawer: This is the View of admin's side drawer .
 ![ Side Drawer](https://github.com/Akshayvellanki/abc/blob/team3/admin2.png)
