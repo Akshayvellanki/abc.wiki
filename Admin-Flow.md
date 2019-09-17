@@ -7,12 +7,14 @@
 ![ Side Drawer](https://github.com/Akshayvellanki/abc/blob/team3/admin2.png)
 
 ### 3. Admin's Profile Page: This is the View of admin's Profile Page .
-![Profile Page](https://github.com/Akshayvellanki/abc/blob/team3/admin%20prof.png)
+![Profile Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-09-17%2018-31-31.png)
 
 ### 4. Add Support staff Page: Through this page an admin can add a support staff member .
-![add support staff Page](https://github.com/Akshayvellanki/abc/blob/team3/admin4.png)
+![add support staff Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-09-17%2018-31-38.png)
 
 ### 5.Ticket status Page: Through this page an admin can check the status of the ticket and also the tickets which are raised.
-![Ticket status Page](https://github.com/Akshayvellanki/abc/blob/team3/admin5.png)
+![Ticket status Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-09-17%2018-31-47.png)
 
+### 6.Solve Ticket Page: Through this page an admin can solve the problem of the ticket and also will be able to chat with the employee to clarify his doubts.
+![Ticket status Page](https://github.com/Akshayvellanki/abc/blob/team3/Screenshot%20from%202019-09-17%2018-31-56.png)
 
